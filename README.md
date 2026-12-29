@@ -24,11 +24,11 @@
 
 | 앱 | 하는 일 |
 |---|---|
-| **[game-planner](https://github.com/LeeLeeLeeee/game-planner)** | 세계관부터 레벨까지 한곳에서 기획하고 서로 어긋난 곳을 찾습니다. |
-| **[aixel](https://github.com/LeeLeeLeeee/aixel)** | 픽셀아트 캐릭터와 동작, 타일을 만들고 고칩니다. |
-| **[aixel Paint](https://github.com/LeeLeeLeeee/aixel-paint)** | 캐릭터와 소품, 배경을 그리고 네 방향 걷기와 공격을 만듭니다. |
-| **[aixel 3D](https://github.com/LeeLeeLeeee/aixel-3d)** | 3D 모델을 만들고 움직여 2D 게임용 그림으로 뽑습니다. |
-| **[game-workbench](https://github.com/LeeLeeLeeee/game-workbench)** | 만든 그림으로 방과 스킬을 꾸미고 Godot에서 실행합니다. |
-| **[video-workbench](https://github.com/LeeLeeLeeee/video-workbench)** | 게임 장면을 짧은 영상으로 만듭니다. |
+| **game-planner** | 세계관부터 레벨까지 한곳에서 기획하고 서로 어긋난 곳을 찾습니다. |
+| **aixel** | 픽셀아트 캐릭터와 동작, 타일을 만들고 고칩니다. |
+| **aixel Paint** | 캐릭터와 소품, 배경을 그리고 네 방향 걷기와 공격을 만듭니다. |
+| **aixel 3D** | 3D 모델을 만들고 움직여 2D 게임용 그림으로 뽑습니다. |
+| **game-workbench** | 만든 그림으로 방과 스킬을 꾸미고 Godot에서 실행합니다. |
+| **video-workbench** | 게임 장면을 짧은 영상으로 만듭니다. |
 
 [포트폴리오](https://me.younghyun-lee.com/) &nbsp; [이력서](https://me.younghyun-lee.com/resume/) &nbsp; [블로그](https://blog.younghyun-lee.com/) &nbsp; [ijj1792@naver.com](mailto:ijj1792@naver.com)
